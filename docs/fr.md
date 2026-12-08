@@ -264,3 +264,5 @@ l'intégration :
 - l'appareil a été réinclus dans la box depuis (il a un nouveau numéro).
 
 La liste complète `/api/devices` contourne ces trois cas.
+
+Fibaro, Home Center, Yubii et le logo Fibaro sont des marques de Nice - Polska Sp. z o.o. Cette intégration est non officielle, sans lien avec Nice - Polska Sp. z o.o. ni approuvée par Nice - Polska Sp. z o.o.

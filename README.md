@@ -122,6 +122,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0 (see NOTICE for the third-party credits). Fibaro, Home Center and
-Yubii are trademarks of their owners (Fibar Group, Nice S.p.A.); this project is
-not affiliated with Fibaro or Nice.
+Apache-2.0 (see NOTICE for the third-party credits). Fibaro, Home Center, Yubii and the Fibaro logo are trademarks of Nice - Polska Sp. z o.o. This project is unofficial, not affiliated with Fibaro or Nice, and not endorsed or sponsored by Nice - Polska Sp. z o.o.

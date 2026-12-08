@@ -239,3 +239,5 @@ checked on a Yubii Home):
 - the device was included again in the box since (it has a new number).
 
 The whole `/api/devices` list avoids all three.
+
+Fibaro, Home Center, Yubii and the Fibaro logo are trademarks of Nice - Polska Sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by Nice - Polska Sp. z o.o.

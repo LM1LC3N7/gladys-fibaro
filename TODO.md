@@ -271,6 +271,7 @@ false` (a missing or unreadable `dead` is refused). A gate with a null
   not a Fibaro API, a redirect names its target. `/api/sections` refused or
   missing: ignored.
 - Gladys `gladys_version >= 5.1.0` (scene triggers and actions).
+- 2026-12-08 — Logo: permitted; https://www.fibaro.com/en/ header logo https://www.fibaro.com/en/wp-content/themes/fibaro-wp-theme/img/common/FIBARO_logo.svg; no logo or trademark clause in https://www.fibaro.com/en/third-party-brands/ or about-us; holder read in the footer: Nice - Polska Sp. z o.o. (replaces Fibar Group / Nice S.p.A. written from memory). Cover: card top right (top left hid the title).
 
 ## Next patch
 
